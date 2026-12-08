@@ -4,9 +4,9 @@ Ink only. A mock has no brand colour, so there is no accent. A dashed outline is
 
 | Role | Light files | Dark files |
 |---|---|---|
-| Loud: mock outline, page outlines, seal, equals sign, tool names | `#111111` | `#fffff5` |
-| Mass: the check's fill | `#d9d8cb` | `#2f3742` |
-| Muted: connectors, the note under a name | `#666660` | `#9a9a90` |
+| Loud: mock outline, page outlines, seal, equals sign, the word under it | `#111111` | `#fffff5` |
+| Mass, second step: the two hash chips | `#d9d8cb` | `#2f3742` |
+| Muted: connectors, the hash placeholders, the two state names | `#666660` | `#9a9a90` |
 | Ground, GitHub's, not drawn | `#ffffff` | `#0d1117` |
 
 ## Mark
@@ -20,16 +20,15 @@ Ink only. A mock has no brand colour, so there is no accent. A dashed outline is
 
 ## Hero
 
-`docs/assets/hero-light.svg` and `hero-dark.svg`. One dashed outline, this mock server, holds three steps on one centre line: draft page, hash check, published page. It grows from the mark: the page with a cut corner, the dashed outline and the seal. Every position below is a stroke centre line.
+`docs/assets/hero-light.svg` and `hero-dark.svg`. One dashed outline, this mock server, holds one row on centre line y 108: draft page, its sha256, an equals sign, the sha256 that `publish_report` is called with, published page. The `=` sits between the two hashes, not between the pages. It grows from the mark: the page with a cut corner, the dashed outline and the seal. Positions are stroke centre lines.
 
-- Canvas: viewBox `0 0 880 300`. Centre line y 108. Three columns, centres x 170, 440 and 710.
-- Strokes: two weights. Thin 2 and heavy 4 in the light file, 1.8 and 3.6 in the dark file. Butt caps, mitre joins.
-- Mock: 812 by 162, x 34 to 846, y 27 to 189, corner radius 28. Heavy loud outline, dash 15, gap 10, offset 7.5, path starting at the top centre. The perimeter is 1900, so 76 dashes fit and one sits centred on each corner. It is the only dashed thing.
-- Pages: 72 by 100, y 58 to 158, corner radius 12, top right corner cut 28. Thin loud outline, no fill. The left one is the draft.
-- Check: a disc, radius 50, mass fill, no outline. Inside it an equals sign: two heavy loud bars, 30 long, at y 101 and 115.
-- Seal: a solid loud disc, radius 16, centre (704, 128), on the right page only. It marks the page as published.
-- Connectors: one thin muted line in each gap, 144 long, 20 clear of each node, ending in an open chevron head, 7 deep and 14 tall.
-- Words: lowercase Satoshi Medium, size 28, outlined to paths. One size. The font is not in this repo. Each is centred under its node. Baseline y 232, loud: draft_report, publish_report, get_report_status. Baseline y 268, muted: sha256 must match, under the check.
+- Canvas: viewBox `0 0 880 264`, symmetric about x 440. Strokes: thin 2 and heavy 4 light, 1.8 and 3.6 dark. Butt caps, mitre joins.
+- Mock: 812 by 162, x 34 to 846, y 27 to 189, corner radius 28. Heavy loud outline, dash 15, gap 10, offset 7.5, from the top centre; 76 dashes, one centred on each corner. The only dashed thing.
+- Pages: 72 by 100, y 58 to 158, x 84 and 724, corner radius 12, top right cut 28. Thin loud outline, no fill. Seal: solid loud disc, radius 16, centre (754, 128), right page only.
+- Hash chips: two pills 158.28 by 44, radius 22, mass second step, no outline, 20 clear of the equals sign. Each holds the muted placeholder `<sha256>`, the README's notation for a value.
+- Equals sign: two heavy loud bars, x 425 to 455, at y 101 and 115.
+- Connectors: thin muted lines page to chip and chip to page, 20 clear of each end, open chevron head 7 deep and 14 tall.
+- Words: lowercase Satoshi Medium, size 28, outlined to paths, one size. Baseline y 232: draft (muted) under the left page, must match (loud) under the equals sign, published (muted) under the right page.
 
 ## Regenerate
 
@@ -37,4 +36,4 @@ There is no build step. The SVGs were drawn once by a script that is not in this
 
 - Each light and dark hero shares every path. Only the colours and the two stroke weights differ.
 - To change a word, outline the new text in Satoshi Medium (weight 500, tracking -0.04em) and replace the matching `<path>`.
-- If the tools in `src/index.js` change, update the three names in the hero and the table in the README.
+- If the tools in `src/index.js` change, update the hero's title and alt, and the table in the README.

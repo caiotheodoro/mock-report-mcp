@@ -13,7 +13,7 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="docs/assets/hero-dark.svg">
-    <img src="docs/assets/hero-light.svg" alt="One dashed outline, the sign for this mock server, holds three shapes in a row, joined by thin arrows. A thin outlined page is the draft that draft_report writes. A pale disc with an equals sign is the check in publish_report: the sha256 must match. A second page with a solid seal is what get_report_status reads once the report is published." width="880">
+    <img src="docs/assets/hero-light.svg" alt="One dashed outline, the sign for this mock server, holds one row. A page marked draft points to a pale chip holding its sha256. An equals sign, captioned must match, stands between that chip and a second sha256 chip, the hash publish_report is called with. That chip points to a page with a solid seal, marked published." width="880">
   </picture>
 </p>
 
