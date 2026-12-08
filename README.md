@@ -13,7 +13,7 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="docs/assets/hero-dark.svg">
-    <img src="docs/assets/hero-light.svg" alt="draft_report writes a draft page, drawn with a dashed outline, and returns its sha256. publish_report, the solid seal, lands on the page only if that sha256 still matches the stored file. get_report_status reads the page as draft or published." width="880">
+    <img src="docs/assets/hero-light.svg" alt="One dashed outline, the sign for this mock server, holds three shapes in a row, joined by thin arrows. A thin outlined page is the draft that draft_report writes. A pale disc with an equals sign is the check in publish_report: the sha256 must match. A second page with a solid seal is what get_report_status reads once the report is published." width="880">
   </picture>
 </p>
 
